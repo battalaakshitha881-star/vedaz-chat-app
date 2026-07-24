@@ -1,4 +1,4 @@
-# Basic Chat App (Vedaz Assignment)
+# Basic Chat App 
 
 A simple chat application built with React (frontend) and Node.js/Express (backend, REST API).
 
